@@ -1,5 +1,5 @@
 ## "What" Docs
-All of our documentation:
+This page documents all the new functionality in this iteration of PopcornPicks.
 
 ## Backend
 All Existing backend function documentation can be found [here](https://github.com/tanmaypardeshi/CSC-510-Project3-PopcornPicks/wiki/Backend).
