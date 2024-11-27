@@ -20,4 +20,14 @@ New frontend features are documented below:
 Added the new like and dislike button to each movie!
 ![image](https://github.com/user-attachments/assets/269af023-3eae-4651-8f07-6be93f50b3b9)
 
+### [Sort by Runtime](https://github.com/ncsuswe24/CSC-510-Project2-PopcornPicks/blob/master/app/src/templates/search.html)
+
+Added a dropdown menu to sort predicted movie recommendations by runtime.
+Options include:
+"Shortest to Longest"
+"Longest to Shortest"
+Sorting dynamically updates the displayed movie cards.
+
+<img width="1436" alt="Screenshot 2024-11-26 at 11 20 08 PM" src="https://github.com/user-attachments/assets/e08a5d9b-8d24-44bd-b7c0-dd8f46e08a63">
+
 
